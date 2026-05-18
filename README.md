@@ -51,7 +51,7 @@ The project also demonstrates important steps in a machine learning workflow inc
 
 ## Dataset Used
 
-- Titanic Dataset
+- Titanic Dataset from Kaggle
 
 ## How to Run
 
@@ -88,7 +88,7 @@ The project also demonstrates important machine learning steps including:
 
 ## Dataset Used
 
-- Iris Dataset
+- Iris Dataset from Kaggle
 
 ## How to Run
 
