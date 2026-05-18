@@ -33,13 +33,6 @@ The notebook explores passenger information such as:
 
 Using data analysis and machine learning techniques, the project studies patterns in the dataset and predicts whether a passenger survived or not.
 
-The project also demonstrates important steps in a machine learning workflow including:
-- Data cleaning
-- Data preprocessing
-- Data visualization
-- Model training
-- Prediction and evaluation
-
 ## Features
 
 - Data analysis using Python
@@ -70,13 +63,6 @@ The notebook analyzes different flower measurements such as:
 
 Using these features, the project studies different Iris flower species and applies machine learning techniques for classification.
 
-The project also demonstrates important machine learning steps including:
-- Data loading
-- Data preprocessing
-- Data visualization
-- Model training
-- Prediction and analysis
-
 ## Features
 
 - Data analysis using Python
@@ -94,12 +80,44 @@ The project also demonstrates important machine learning steps including:
 
 Open the notebook in Google Colab or Jupyter Notebook and run the cells step-by-step.
 
-## What I Learned
 
-- Basics of Machine Learning
-- Classification models
-- Working with datasets
+# COVID-19 Dataset Analysis
+
+This project explores and analyzes COVID-19 related data using Python and Machine Learning tools.
+
+The goal of this project was to analyze COVID-19 trends and identify the top affected countries using graphs and data visualization techniques.
+
+The notebook studies different aspects of the dataset such as:
+- Number of cases
+- Trends and patterns
+- Data visualization
+- Statistical analysis
+
+The project demonstrates how real-world healthcare data can be analyzed using data science techniques and Python libraries.
+
+## Features
+
+- COVID-19 data analysis
 - Data preprocessing
 - Data visualization
-- Prediction and analysis
-- Using Python libraries for ML
+- Trend analysis
+- Statistical insights
+- Machine learning workflow
+
+## Dataset Used
+
+- COVID-19 Dataset from Kaggle
+
+## How to Run
+
+Open the notebook in Google Colab or Jupyter Notebook and run the cells step-by-step.
+
+## What I Learned
+
+- Basics of Machine Learning and data analysis
+- Classification models
+- Working with real-world datasets
+- Data preprocessing
+- Data visualization
+- Prediction and trend analysis
+- Using Python libraries for ML and Data Science
