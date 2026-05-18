@@ -2,7 +2,7 @@
 
 This repository contains beginner Machine Learning projects and dataset analysis notebooks created using Python and Google Colab.
 
-The projects focus on:
+## The projects focus on:
 - Data analysis
 - Data preprocessing
 - Visualization
@@ -11,7 +11,7 @@ The projects focus on:
 
 The notebooks use popular datasets to understand how machine learning models work and how data is prepared before training.
 
-Technologies and libraries used across the projects include:
+## Technologies and libraries used across the projects include:
 - Python
 - Pandas
 - NumPy
@@ -112,7 +112,7 @@ The project demonstrates how real-world healthcare data can be analyzed using da
 
 Open the notebook in Google Colab or Jupyter Notebook and run the cells step-by-step.
 
-## What I Learned
+## What I Learned from the projects
 
 - Basics of Machine Learning and data analysis
 - Classification models
